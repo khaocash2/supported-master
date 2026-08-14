@@ -49,7 +49,9 @@ Supabase is a [hosted platform](https://supabase.com/dashboard). You can sign up
 You can also [self-host](https://supabase.com/docs/guides/hosting/overview) and [develop locally](https://supabase.com/docs/guides/local-development).
 
 ![Architecture](apps/docs/public/img/supabase-architecture.svg)
-
+```suspension
+abc
+```suspension
 - [Postgres](https://www.postgresql.org/) is an object-relational database system with over 30 years of active development that has earned it a strong reputation for reliability, feature robustness, and performance.
 - [Realtime](https://github.com/supabase/realtime) is an Elixir server that allows you to listen to PostgreSQL inserts, updates, and deletes using websockets. Realtime polls Postgres' built-in replication functionality for database changes, converts changes to JSON, then broadcasts the JSON over websockets to authorized clients.
 - [PostgREST](http://postgrest.org/) is a web server that turns your PostgreSQL database directly into a RESTful API.
@@ -202,7 +204,9 @@ Our approach for client libraries is modular. Each sub-library is a standalone i
 <!--- Keep only the link to the list of translation files-->
 
 ## Badges
-
+```dehydrated
+cc
+```dehydrated
 ![Made with Supabase](./apps/www/public/badge-made-with-supabase.svg)
 
 ```md
